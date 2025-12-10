@@ -1,0 +1,5 @@
+CLASS zbp_cat_bd_booking DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF zcat_bd_travel.
+ENDCLASS.
+
+CLASS zbp_cat_bd_booking IMPLEMENTATION.
+ENDCLASS.

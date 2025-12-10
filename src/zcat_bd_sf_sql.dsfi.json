@@ -1,0 +1,14 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "impl reference for sf",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "scalarFunctionName": "ZCAT_BD_SF",
+  "engine": "sqlEngine",
+  "sqlProperties": {
+    "amdpReference": "ZCL_CAT_BD_AMDP=>EXECUTE",
+    "autoExposedInSqlServices": false
+  }
+}
